@@ -1,0 +1,61 @@
+# -----------------------------
+# General / Project files
+# -----------------------------
+HELP.md
+
+# -----------------------------
+# Build folders
+# -----------------------------
+/target/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# -----------------------------
+# Maven / Gradle
+# -----------------------------
+/.mvn/wrapper/maven-wrapper.jar
+/.nb-gradle/
+
+# -----------------------------
+# IDE files
+# -----------------------------
+# IntelliJ IDEA
+/.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse / STS
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+
+# VS Code
+.vscode/
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+
+# -----------------------------
+# Spring Boot sensitive files
+# -----------------------------
+.env
+/src/main/resources/application.properties
+/src/main/resources/application.yml
+/src/main/resources
+
