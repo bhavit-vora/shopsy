@@ -46,17 +46,14 @@ The application uses **MySQL** for data storage and follows **clean architecture
 ```text
 src
 ├── main
-│   ├── java
-│   │   └── com.example.ecommerce
-│   │       ├── controller       # REST APIs (User, Product, Cart, CartItem, Order)
-│   │       ├── service          # Business logic
-│   │       ├── repository       # JPA repositories for database access
-│   │       ├── model            # Entity classes
-│   │       ├── security         # Spring Security config (Auth + RBAC)
-│   │       └── ECommerceApplication.java
-│   └── resources
-│       ├── application.properties.example  # Template config
-│       └── application.yml
-└── test
-    └── java
+   ├── java
+   │   └── com.example.ecommerce
+   │       ├── controller       # REST APIs (User, Product, Cart, CartItem, Order)
+   │       ├── service          # Business logic
+   │       ├── repository       # JPA repositories for database access
+   │       ├── model            # Entity classes
+   │       ├── security         # Spring Security config (Auth + RBAC)
+   │       └── ShopsyApplication.java
+   └── resources
+       └── application.properties
 ```
